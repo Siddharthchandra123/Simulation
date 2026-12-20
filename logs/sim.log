@@ -1,0 +1,26 @@
+[INFO] [launch]: All log files can be found below /home/sidd/.ros/log/2026-12-20-16-12-02-431653-DESKTOP-EL1VQ0I-72901
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [72911]
+[INFO] [parameter_bridge-2]: process started with pid [72914]
+[parameter_bridge-2] [INFO] [1797783122.860777973] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797783122.865337879] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797783122.871355452] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797783122.873607774] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797783122.877602577] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797783122.879280714] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image_raw (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_1"]/link[@name="link"]/collision[@name="col"]/geometry/box[@size="0.7 0.55 0.45"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L84]: XML Attribute[size] in element[box] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_1"]/link[@name="link"]/visual[@name="vis"]/geometry/box[@size="0.7 0.55 0.45"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L86]: XML Attribute[size] in element[box] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_2"]/link[@name="link"]/collision[@name="col"]/geometry/sphere[@radius="0.38"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L96]: XML Attribute[radius] in element[sphere] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_2"]/link[@name="link"]/visual[@name="vis"]/geometry/sphere[@radius="0.38"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L98]: XML Attribute[radius] in element[sphere] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_3"]/link[@name="link"]/collision[@name="col"]/geometry/box[@size="1.1 0.8 0.8"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L108]: XML Attribute[size] in element[box] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_3"]/link[@name="link"]/visual[@name="vis"]/geometry/box[@size="1.1 0.8 0.8"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L110]: XML Attribute[size] in element[box] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_4"]/link[@name="link"]/collision[@name="col"]/geometry/cylinder[@radius="0.4"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L120]: XML Attribute[radius] in element[cylinder] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_4"]/link[@name="link"]/collision[@name="col"]/geometry/cylinder[@length="0.36"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L120]: XML Attribute[length] in element[cylinder] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_4"]/link[@name="link"]/visual[@name="vis"]/geometry/cylinder[@radius="0.4"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L122]: XML Attribute[radius] in element[cylinder] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_4"]/link[@name="link"]/visual[@name="vis"]/geometry/cylinder[@length="0.36"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L122]: XML Attribute[length] in element[cylinder] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_5"]/link[@name="link"]/collision[@name="col"]/geometry/box[@size="1.4 0.9 0.7"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L132]: XML Attribute[size] in element[box] not defined in SDF.
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="rover_world"]/model[@name="mars_rock_5"]/link[@name="link"]/visual[@name="vis"]/geometry/box[@size="1.4 0.9 0.7"]:/home/sidd/ros2_ws/src/adaptive_rover_sim/worlds/world.sdf:L134]: XML Attribute[size] in element[box] not defined in SDF.
+[INFO] [create-3]: process started with pid [73079]
+[create-3] [INFO] [1797783127.017518326] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 73079]
+[parameter_bridge-2] [INFO] [1797783135.825447092] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
